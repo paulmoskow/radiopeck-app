@@ -51,3 +51,4 @@ app.*.map.json
 .venv/
 model_onnx/
 __pycache__/
+data/app_package/
